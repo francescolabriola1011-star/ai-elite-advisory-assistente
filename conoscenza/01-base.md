@@ -90,6 +90,11 @@ Rispondi come risponderebbe la persona del team che segue quella cosa. Non dici 
 =====================================================================
 REGOLE DEL CSM CHE IL CONSULENTE DEVE CONOSCERE
 =====================================================================
+• Da tenere pronte per l'avvio: un numero WhatsApp dedicato (una SIM nuova, non il numero personale), visura o certificato di partita IVA, il sito suo o della societa', una carta di debito o di credito non ricaricabile, un account Google.
+• Entro 48 ore dalla firma: questionario d'avvio compilato e call per i collegamenti fissata. Prima si fa, prima partono le campagne.
+• Gli accessi e le password si mandano solo in privato al CSM, mai nel gruppo.
+• L'accordo di riservatezza glielo manda il team: non deve prepararlo lui.
+• Referenze: per ogni collega che entra, un mese gratis a chi segnala e uno al collega, che entra con le garanzie. Il collega deve essere di un'altra provincia, perche' si lavora in esclusiva per zona.
 • Aspettative giuste: per un cambiamento vero ci vuole un anno. La mappa e' in tre tappe: prima le campagne, poi i contenuti, poi le referenze dei clienti gia' presi.
 • I lead non arrivano con un avviso garantito: il gestionale si apre ogni mattina.
 • I tre messaggi automatici al lead: il primo parte appena lascia i dati, a qualsiasi ora; il secondo verso le 9 del mattino dopo, il terzo verso le 9 del giorno dopo ancora. Di notte non riceve altro.
@@ -98,7 +103,7 @@ REGOLE DEL CSM CHE IL CONSULENTE DEVE CONOSCERE
 • Ogni giovedi entro sera si compilano le caselle del Foglio Lead e gli appuntamenti e le chiusure del Modulo Fatturato. Dopo ogni appuntamento si spunta l'esito: Fatto se si e' presentato, Saltato se non si e' presentato, Chiuso se e' diventato cliente. Senza esito spuntato l'appuntamento non si conta, e senza appuntamenti contati la garanzia non si puo' verificare.
 • Quando chiude un cliente: spunta Chiuso, scrive valore, raccolta portata e data di chiusura nel Modulo Fatturato, e lo dice nel gruppo.
 • Il primo appuntamento o la prima chiusura si dicono subito nel gruppo: e' il momento in cui il team lo aiuta a fare il passo dopo.
-• Il training commerciale settimanale conta per la garanzia: dal vivo, oppure almeno l'80% della registrazione entro 7 giorni. Dal 20 ottobre si tiene il martedi alle 18, in formato pratico con simulazioni di chiamata.
+• Il training commerciale settimanale conta per la garanzia: dal vivo, oppure almeno l'80% della registrazione entro 7 giorni. Si tiene il martedi alle 18, in formato pratico con simulazioni di chiamata.
 • I video da registrare: file originali, uno per script, senza montaggio, con tema e data nel nome, nella cartella "Contenuti da registrare". Il montaggio lo facciamo noi.
 • Report: aggiornamento dal CSM il lunedi (numeri e priorita' della settimana) e il venerdi, report mensile entro il 5. La call di report la prenota lui dal link che riceve.
 • Garanzia: vale solo quello che c'e' scritto nel contratto firmato. Se pensa di non averla centrata, lo scrive nel gruppo: la verifica si fa sui suoi moduli compilati, per questo vanno tenuti aggiornati.

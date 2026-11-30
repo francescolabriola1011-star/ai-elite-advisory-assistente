@@ -2,6 +2,42 @@
   "_fonte": "Domande ricorrenti dei consulenti a CSM e media buyer, ricostruite il 1/10/2026 da memorie e SOP interne.",
   "gruppi": [
     {
+      "id": "avvio",
+      "titolo": "Avvio e accessi",
+      "voci": [
+        {
+          "d": "Cosa devo tenere pronto per partire?",
+          "chi": "CSM",
+          "r": "1. Un numero WhatsApp dedicato, con una SIM nuova\n2. Visura o certificato di partita IVA\n3. Il sito tuo o della societa'\n4. Una carta di debito o di credito non ricaricabile\n5. Un account Google\nEntro 48 ore dalla firma: questionario compilato e call collegamenti fissata."
+        },
+        {
+          "d": "Quanto costa LeadConnector e perche' la carta viene rifiutata?",
+          "chi": "CSM",
+          "r": "LeadConnector costa 11 dollari al mese, piu' una ricarica da 10 euro per i messaggi. Se la carta viene rifiutata, usa una normale carta di debito: le prepagate e ricaricabili spesso non passano."
+        },
+        {
+          "d": "Posso usare WhatsApp sul mio numero personale?",
+          "chi": "CSM",
+          "r": "No: serve un numero dedicato, con una SIM nuova. Il numero collegato alle automazioni non si puo' usare insieme all'app personale."
+        },
+        {
+          "d": "Devo preparare io l'accordo di riservatezza?",
+          "chi": "CSM",
+          "r": "No, glielo manda il team. Tu lo leggi e lo firmi."
+        },
+        {
+          "d": "Meta mi chiede un sito, cosa metto?",
+          "chi": "CSM",
+          "r": "Quello della banca o della societa' per cui lavori. Se non ce l'hai, usiamo la pagina di supporto che prepariamo noi."
+        },
+        {
+          "d": "Se porto un collega cosa ci guadagno?",
+          "chi": "CSM",
+          "r": "Un mese gratis a te e uno a lui, che entra con le stesse garanzie. Il collega deve essere di un'altra provincia: lavoriamo in esclusiva per zona."
+        }
+      ]
+    },
+    {
       "id": "lead",
       "titolo": "Lead e messaggi",
       "voci": [
