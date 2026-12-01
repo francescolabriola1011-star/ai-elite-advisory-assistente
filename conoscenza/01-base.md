@@ -48,7 +48,7 @@ IL PERCORSO DEL LEAD (regole ufficiali)
 • Appena leggi il messaggio automatico, manda un breve messaggio personale con l'orario in cui lo chiamerai. Meglio subito nella prima ora, soprattutto nel fine settimana. Non sostituisce la chiamata entro 5 minuti quando puoi farla.
 • Si chiama entro 5 minuti da quando entra. Le chiamate rendono fra le 8 e le 10 e fra le 17 e le 20.
 • OGNI chiamata va con un messaggio WhatsApp subito dopo, entro pochi minuti. Una chiamata senza messaggio non conta come tentativo. Vale al primo contatto, al follow up, dopo l'appuntamento.
-• Cadenza e sequenza dei messaggi: esattamente come nel doc Messaggi da mandare, riportato integralmente piu' sotto (passo consigliato dopo l'automatico, 1. messaggio audio, 2. messaggio dopo call senza risposta, 3. chiusura ciclo). Le chiamate si fanno sempre da WhatsApp, non con la chiamata normale.
+• Cadenza e sequenza dei messaggi: esattamente come nel doc Messaggi da mandare, riportato integralmente piu' sotto (passo consigliato dopo l'automatico, 1. messaggio audio, 2. messaggio dopo call senza risposta, 3. chiusura ciclo). Le chiamate si fanno sempre dal telefono normale, non da WhatsApp: oggi la chiamata WhatsApp crea diffidenza. Se non risponde, si richiama subito una seconda volta.
 • A chi ha smesso di rispondere: si chiama e si manda solo il nome col punto di domanda, es. "Marco?". Funziona spesso dopo giorni di silenzio.
 • Prima call: 10-12 minuti, si qualifica e si fissa l'appuntamento IN STUDIO, dal vivo. La video call solo per chi abita lontano. Non si vende e non si spiegano i mercati al telefono: "te lo spiego con calma quando ci vediamo".
 • I 4 elementi da capire in prima call: obiettivo, come gestisce oggi i risparmi (pain), due numeri (quanto mette da parte al mese e quanto ha fermo), consapevolezza e se decide da solo o col partner. Se decide in due, il partner viene all'appuntamento.
@@ -674,8 +674,8 @@ Giorno
 	Giorno 3
 	3 chiamate e il 3° audio
 	Se risponde → si fissa l'appuntamento. Se dopo il giorno 3 non ha risposto → "no risposta", si ricontatta nelle settimane successive.
-Le chiamate si fanno sempre da WhatsApp, non con la chiamata normale
-Chiama il lead dalla chat WhatsApp dove gli è arrivato il primo messaggio. Vede la chiamata nella stessa conversazione, riconosce chi sei e non ti scambia per un call center. Se non risponde, gli audio arrivano nella stessa chat, di seguito.
+Le chiamate si fanno sempre dal telefono normale, non da WhatsApp
+Chiama il lead col numero di telefono normale, in orari non da call center (no a pranzo, bene dopo le 17:30). Oggi la chiamata WhatsApp crea diffidenza, la chiamata normale no. Se non risponde, richiama subito una seconda volta, poi manda gli audio nella chat WhatsApp del primo messaggio.
 Consigliato, subito dopo il primo messaggio automatico: messaggio breve scritto o audio (da mandare quando si legge il messaggio, meglio se subito nella prima ora, specialmente se nel weekend)
 Ciao [Nome], ho ricevuto la tua richiesta, ti avviso solo che ti contatterò alle [ora]. In caso non ci fossi, avvisami pure qui 👍
 1. Messaggio audio
@@ -1817,8 +1817,8 @@ Giorno
 	3 chiamate e il 3° audio
 	Se risponde → si fissa l'appuntamento. Se dopo il giorno 3 non ha risposto → "no risposta", si ricontatta nelle settimane successive.
 
-LE CHIAMATE SI FANNO SEMPRE DA WHATSAPP, NON CON LA CHIAMATA NORMALE
-Chiama il lead dalla chat WhatsApp dove gli è arrivato il primo messaggio. Vede la chiamata nella stessa conversazione, riconosce chi sei e non ti scambia per un call center. Se non risponde, gli audio arrivano nella stessa chat, di seguito.
+LE CHIAMATE SI FANNO SEMPRE DAL TELEFONO NORMALE, NON DA WHATSAPP
+Chiama il lead col numero di telefono normale, in orari non da call center (no a pranzo, bene dopo le 17:30). Oggi la chiamata WhatsApp crea diffidenza, la chiamata normale no. Se non risponde, richiama subito una seconda volta, poi manda gli audio nella chat WhatsApp del primo messaggio.
 1. MESSAGGIO AUDIO
 Ciao [Nome], sono [Consulente], mi occupo di oro fisico da investimento qui a [zona], piacere di conoscerti. Ti contatto per la richiesta che hai lasciato su come proteggere una parte dei tuoi risparmi con l'oro. Riusciamo a sentirci in giornata per una breve call conoscitiva, giusto per capire se posso esserti utile nella tua situazione?
 
@@ -2218,7 +2218,7 @@ OBIEZIONE "RIMANDIAMO A GENNAIO" (novembre e dicembre)
 DOPO LA CHIAMATA E FOLLOW UP
 • Nella conferma dell'appuntamento allega 2 o 3 screenshot di messaggi veri di tuoi clienti soddisfatti, col nome coperto. Funziona molto meglio del biglietto da visita e fa presentare molte piu' persone all'appuntamento. (02/09, 07/10)
 • Un lead che non risponde all'audio non e' un lead disinteressato: spesso e' un professionista impegnato. Non raccontarti scuse, continua la sequenza. C'e' chi non risponde alla chiamata e ti scrive su WhatsApp due minuti dopo: va preso quando vuole lui. (23/09, 07/10)
-• Chiama sempre dalla chat WhatsApp: vede la tua foto e il tuo nome, la chiamata non sembra un call center, e audio e messaggi restano nella stessa conversazione. (14/10)
+• Chiama dal telefono normale, non da WhatsApp: oggi la chiamata WhatsApp crea diffidenza, la chiamata normale no. Se non risponde, richiama subito una seconda volta, poi gli audio nella chat WhatsApp del primo messaggio. (1/12)
 • Nel messaggio dopo la chiamata manda qualcosa che parli di te, non la brochure della banca: uno screenshot di un messaggio di un cliente o una recensione Google. Funziona anche per reciprocita': gli hai dato qualcosa, si sente in debito di presentarsi. (14/10)
 • Le recensioni e i messaggi dei clienti devono essere veri, mai inventati. Se pensi di non averne, salva da oggi ogni "grazie, mi trovo bene" e ogni presentazione che ricevi, copri il nome e usali. (14/10)
 • Se un lead ti risponde male, fermati e non insistere. Se ti capita spesso, dillo al team e si correggono le campagne: una campagna che porta qualche persona scortese puo' portare anche il cliente buono. (14/10)
