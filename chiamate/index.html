@@ -52,6 +52,11 @@
   .elenco a { color:var(--giallo); font-weight:700; }
   .vuoto { color:var(--grigio); }
   .blocco { max-width:640px; margin:60px auto; text-align:center; padding:0 20px; }
+  #notaLead { margin:12px 0 6px; }
+  .lead { max-height:260px; overflow:auto; display:grid; gap:6px; }
+  .lead button { display:flex; justify-content:space-between; gap:10px; width:100%; text-align:left; padding:11px 12px; background:var(--blu); color:var(--bianco); border:1px solid var(--blu3); border-radius:10px; font-size:15px; }
+  .lead button:hover, .lead button.scelto { border-color:var(--giallo); background:rgba(255,210,31,.08); }
+  .lead button span { color:var(--grigio); font-size:13px; flex:none; }
 </style>
 </head>
 <body>
@@ -88,7 +93,11 @@
       </div>
       <div class="stato" id="dopo">
         <div class="passo" style="margin-top:0"><b>3</b> Con chi hai parlato?</div>
-        <input type="text" id="lead" placeholder="Nome e cognome del contatto" autocomplete="off" maxlength="60">
+        <input type="text" id="lead" placeholder="Scrivi le prime lettere o il nome completo" autocomplete="off" maxlength="60">
+        <div id="boxLead" hidden>
+          <p class="nota" id="notaLead">Tocca il contatto tra i tuoi ultimi lead:</p>
+          <div class="lead" id="listaLead"></div>
+        </div>
         <button class="grande" id="invia">Carica la chiamata</button>
         <p style="text-align:center;margin:10px 0 0"><button class="secondario" id="scarta">Non ha risposto, scarta</button></p>
       </div>
@@ -181,11 +190,41 @@ function nomeLead() {
 }
 
 var inAttesa = null;
+var ultimiLead = [];
+
+/* Elenco degli ultimi lead del cliente (solo nome e data). Se il ricevitore non risponde resta il campo libero. */
+function caricaLead() {
+  chiama('lead').then(function (d) {
+    ultimiLead = (d && d.ok && d.lead) ? d.lead : [];
+    filtraLead();
+  }).catch(function () { ultimiLead = []; filtraLead(); });
+}
+
+function normale(t) { return String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+
+function filtraLead() {
+  if (!ultimiLead.length) { $('boxLead').hidden = true; return; }
+  var q = normale($('lead').value.trim());
+  var parole = q.split(/\s+/).filter(Boolean);
+  var trovati = ultimiLead.filter(function (l) {
+    var n = normale(l.nome);
+    return parole.every(function (p) { return n.indexOf(p) >= 0; });
+  });
+  $('boxLead').hidden = false;
+  $('notaLead').textContent = trovati.length ? 'Tocca il contatto tra i tuoi ultimi lead:'
+    : 'Non e\' tra i tuoi ultimi lead: va bene, carica col nome che hai scritto.';
+  $('listaLead').innerHTML = trovati.map(function (l) {
+    var scelto = normale(l.nome) === q ? ' class="scelto"' : '';
+    return '<button type="button"' + scelto + ' data-nome="' + esc(l.nome) + '">' + esc(l.nome) +
+           (l.data ? '<span>' + esc(l.data) + '</span>' : '') + '</button>';
+  }).join('');
+}
 
 function chiediNome(blob, secondi, fonte) {
   inAttesa = {blob: blob, secondi: secondi, fonte: fonte};
   $('dopo').classList.add('on');
   $('lead').value = '';
+  filtraLead();
   $('lead').focus();
 }
 
@@ -308,6 +347,14 @@ $('invia').onclick = function () {
   carica(inAttesa.blob, lead, inAttesa.secondi, inAttesa.fonte);
 };
 $('lead').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('invia').click(); });
+$('lead').addEventListener('input', filtraLead);
+$('listaLead').addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-nome]');
+  if (!b) return;
+  $('lead').value = b.getAttribute('data-nome');
+  filtraLead();
+  $('invia').focus();
+});
 $('scarta').onclick = function () {
   inAttesa = null; $('dopo').classList.remove('on'); $('statoRec').classList.remove('on'); $('file').value = '';
 };
@@ -322,6 +369,7 @@ if (!codice || !RICEVITORE) {
     $('app').hidden = false;
     $('saluto').textContent = 'Ciao ' + d.nome + ', registra la chiamata';
     mostraScript(d.script);
+    caricaLead();
     aggiornaElenco();
     setInterval(aggiornaElenco, 60000);
   }).catch(function () { $('nonvalido').hidden = false; });
