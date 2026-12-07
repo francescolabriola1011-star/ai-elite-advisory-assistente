@@ -58,7 +58,7 @@
 <header>
   <div class="marchio">AI Elite Advisory</div>
   <h1 id="saluto">Registra la chiamata</h1>
-  <p>Scrivi il nome del contatto, avvia la registrazione e chiama. Alla fine il file arriva da solo nella tua cartella, e qualche minuto dopo trovi qui sotto il riscontro sulla chiamata.</p>
+  <p>Avvia la registrazione e chiama. Quando chiudi scrivi con chi hai parlato: Alla fine il file arriva da solo nella tua cartella, e qualche minuto dopo trovi qui sotto il riscontro sulla chiamata.</p>
 </header>
 
 <div id="nonvalido" class="blocco" hidden>
@@ -71,10 +71,7 @@
     <div class="card">
       <h2>Nuova chiamata</h2>
 
-      <div class="passo"><b>1</b> Nome e cognome del contatto</div>
-      <input type="text" id="lead" placeholder="Es. Mario Rossi" autocomplete="off" maxlength="60">
-
-      <div class="passo"><b>2</b> Come chiami</div>
+      <div class="passo"><b>1</b> Come chiami</div>
       <div class="scelte">
         <label><input type="radio" name="modo" value="vivavoce" checked>
           <span>Dal telefono, in vivavoce accanto al computer<small>Registra il microfono del computer: sente te e il contatto.</small></span></label>
@@ -82,12 +79,18 @@
           <span>Dal computer (WhatsApp Web, WhatsApp desktop, Zoom)<small>Ti chiede di condividere la scheda o lo schermo: spunta "condividi audio".</small></span></label>
       </div>
 
-      <div class="passo"><b>3</b> Registra</div>
+      <div class="passo"><b>2</b> Registra</div>
       <button class="grande" id="avvia">Avvia la registrazione</button>
       <div class="stato" id="statoRec">
         <div class="timer" id="timer">00:00</div>
         <div class="livello"><i id="liv"></i></div>
         <p class="nota" id="notaRec">Sto registrando. Chiama il contatto e segui lo script qui accanto.</p>
+      </div>
+      <div class="stato" id="dopo">
+        <div class="passo" style="margin-top:0"><b>3</b> Con chi hai parlato?</div>
+        <input type="text" id="lead" placeholder="Nome e cognome del contatto" autocomplete="off" maxlength="60">
+        <button class="grande" id="invia">Carica la chiamata</button>
+        <p style="text-align:center;margin:10px 0 0"><button class="secondario" id="scarta">Non ha risposto, scarta</button></p>
       </div>
 
       <div class="oppure">oppure, se hai già registrato la chiamata col telefono</div>
@@ -177,8 +180,18 @@ function nomeLead() {
   return n;
 }
 
+var inAttesa = null;
+
+function chiediNome(blob, secondi, fonte) {
+  inAttesa = {blob: blob, secondi: secondi, fonte: fonte};
+  $('dopo').classList.add('on');
+  $('lead').value = '';
+  $('lead').focus();
+}
+
 async function avvia() {
-  if (!nomeLead()) return;
+  if (inAttesa && !confirm('La chiamata precedente non e\' ancora caricata. La scarto e ne registro una nuova?')) return;
+  inAttesa = null; $('dopo').classList.remove('on');
   var modo = document.querySelector('input[name=modo]:checked').value;
   try {
     var mic = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: modo === 'computer', noiseSuppression: false, autoGainControl: true}});
@@ -208,7 +221,6 @@ async function avvia() {
     $('statoRec').classList.add('on');
     $('avvia').textContent = 'Termina e carica';
     $('avvia').classList.add('ferma');
-    $('lead').disabled = true;
     var buf = new Uint8Array(analizzatore.frequencyBinCount);
     giro = setInterval(function () {
       var s = (Date.now() - inizio) / 1000;
@@ -232,7 +244,6 @@ function ferma(annulla) {
   if (ctx) { ctx.close(); ctx = null; }
   $('avvia').textContent = 'Avvia la registrazione';
   $('avvia').classList.remove('ferma');
-  $('lead').disabled = false;
   if (annulla) $('statoRec').classList.remove('on');
 }
 
@@ -240,8 +251,8 @@ function finito() {
   if (rec._annulla) return;
   var secondi = Math.round((Date.now() - inizio) / 1000);
   var blob = new Blob(pezzi, {type: (mimeScelto || 'audio/webm').split(';')[0]});
-  $('notaRec').textContent = 'Registrazione chiusa: ' + durata(secondi) + '.';
-  carica(blob, $('lead').value.trim(), secondi, 'pagina');
+  $('notaRec').textContent = 'Registrazione chiusa: ' + durata(secondi) + '. Scrivi con chi hai parlato e caricala.';
+  chiediNome(blob, secondi, 'pagina');
 }
 
 function carica(blob, lead, secondi, fonte) {
@@ -270,6 +281,7 @@ function carica(blob, lead, secondi, fonte) {
       $('barra').style.width = '100%';
       $('testoUp').textContent = 'Fatto: la chiamata con ' + lead + ' e\' nella tua cartella. Il riscontro arriva qui sotto entro una quindicina di minuti.';
       $('lead').value = ''; $('file').value = '';
+      inAttesa = null; $('dopo').classList.remove('on'); $('statoRec').classList.remove('on');
       setTimeout(aggiornaElenco, 1500);
     })
     .catch(function () {
@@ -287,12 +299,19 @@ function carica(blob, lead, secondi, fonte) {
 $('avvia').onclick = function () { (rec && rec.state === 'recording') ? ferma() : avvia(); };
 $('caricaFile').onclick = function () {
   var f = $('file').files[0];
-  var lead = nomeLead();
-  if (!lead) return;
   if (!f) { alert('Scegli prima il file della registrazione.'); return; }
-  carica(f, lead, 0, 'file');
+  chiediNome(f, 0, 'file');
 };
-window.addEventListener('beforeunload', function (e) { if (rec && rec.state === 'recording') { e.preventDefault(); e.returnValue = ''; } });
+$('invia').onclick = function () {
+  var lead = nomeLead();
+  if (!lead || !inAttesa) return;
+  carica(inAttesa.blob, lead, inAttesa.secondi, inAttesa.fonte);
+};
+$('lead').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('invia').click(); });
+$('scarta').onclick = function () {
+  inAttesa = null; $('dopo').classList.remove('on'); $('statoRec').classList.remove('on'); $('file').value = '';
+};
+window.addEventListener('beforeunload', function (e) { if ((rec && rec.state === 'recording') || inAttesa) { e.preventDefault(); e.returnValue = ''; } });
 
 if (!codice || !RICEVITORE) {
   $('nonvalido').hidden = false;
