@@ -130,8 +130,8 @@
 </main>
 
 <script>
-/* Indirizzo del ricevitore Apps Script (app web). Vuoto finche' non e' pubblicato. */
-var RICEVITORE = '';
+/* Indirizzo del ricevitore Apps Script (app web, progetto Registra chiamate). */
+var RICEVITORE = 'https://script.google.com/macros/s/AKfycbwsCmyT30tcbyu5IiBHUUXIbNfeunCKDiwS5sy3YEVXoENOeSOXXUgBk6Qo1lIBJqiG/exec';
 var codice = new URLSearchParams(location.search).get('c') || '';
 var rec = null, pezzi = [], inizio = 0, giro = null, flussi = [], ctx = null, analizzatore = null, mimeScelto = '';
 
@@ -141,7 +141,7 @@ function durata(s) { return due(Math.floor(s / 60)) + ':' + due(Math.floor(s % 6
 function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 
 function chiama(azione) {
-  return fetch(RICEVITORE + '?azione=' + azione + '&c=' + encodeURIComponent(codice)).then(function (r) { return r.json(); });
+  return fetch(RICEVITORE + '?azione=' + azione + '&codice=' + encodeURIComponent(codice)).then(function (r) { return r.json(); });
 }
 
 function mostraScript(testo) {
