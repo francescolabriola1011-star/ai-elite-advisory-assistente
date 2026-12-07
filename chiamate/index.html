@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Registra la chiamata</title>
+<style>
+  :root { --blu:#0B1A3A; --blu2:#13254d; --blu3:#1d3466; --giallo:#FFD21F; --oro:#D4A537; --bianco:#ffffff; --grigio:#b9c2d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--blu); color:var(--bianco); font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  header { padding:22px 20px 8px; max-width:1180px; margin:0 auto; }
+  header .marchio { color:var(--oro); font-weight:700; letter-spacing:.08em; font-size:12px; text-transform:uppercase; }
+  header h1 { margin:6px 0 4px; font-size:28px; line-height:1.2; }
+  header p { margin:0; color:var(--grigio); }
+  main { max-width:1180px; margin:0 auto; padding:12px 20px 60px; display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:20px; align-items:start; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background:var(--blu2); border:1px solid var(--blu3); border-radius:14px; padding:20px; margin-bottom:20px; }
+  .card h2 { margin:0 0 12px; font-size:18px; }
+  .passo { display:flex; gap:10px; align-items:center; margin:16px 0 8px; font-weight:700; }
+  .passo b { background:var(--giallo); color:var(--blu); width:24px; height:24px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:13px; flex:none; }
+  input[type=text] { width:100%; padding:13px 14px; border-radius:10px; border:1px solid var(--blu3); background:var(--blu); color:var(--bianco); font-size:16px; }
+  input[type=text]:focus { outline:2px solid var(--giallo); border-color:transparent; }
+  .scelte { display:grid; gap:8px; }
+  .scelte label { display:flex; gap:10px; align-items:flex-start; padding:12px; border:1px solid var(--blu3); border-radius:10px; cursor:pointer; }
+  .scelte label:has(input:checked) { border-color:var(--giallo); background:rgba(255,210,31,.06); }
+  .scelte small { display:block; color:var(--grigio); }
+  .scelte input { margin-top:4px; accent-color:var(--giallo); }
+  button { font:inherit; cursor:pointer; border:0; border-radius:12px; }
+  .grande { width:100%; padding:16px; font-size:18px; font-weight:800; background:var(--giallo); color:var(--blu); margin-top:16px; }
+  .grande:disabled { opacity:.45; cursor:not-allowed; }
+  .grande.ferma { background:var(--bianco); }
+  .secondario { background:transparent; color:var(--giallo); border:1px solid var(--giallo); padding:10px 14px; font-weight:700; }
+  .stato { margin-top:14px; padding:12px 14px; border-radius:10px; background:var(--blu); border:1px solid var(--blu3); display:none; }
+  .stato.on { display:block; }
+  .timer { font-size:34px; font-weight:800; font-variant-numeric:tabular-nums; }
+  .livello { height:8px; background:var(--blu3); border-radius:4px; overflow:hidden; margin-top:8px; }
+  .livello i { display:block; height:100%; width:0; background:var(--oro); transition:width .08s; }
+  .barra { height:10px; background:var(--blu3); border-radius:5px; overflow:hidden; margin-top:10px; }
+  .barra i { display:block; height:100%; width:0; background:var(--giallo); }
+  .nota { color:var(--grigio); font-size:14px; }
+  .oppure { text-align:center; color:var(--grigio); margin:18px 0 6px; font-size:14px; }
+  .file { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .script { max-height: calc(100vh - 140px); overflow:auto; position:sticky; top:16px; }
+  @media (max-width: 900px) { .script { max-height:none; position:static; } }
+  .script h3 { color:var(--giallo); margin:18px 0 6px; font-size:16px; }
+  .script p { margin:6px 0; }
+  .script .citazione { border-left:3px solid var(--oro); padding-left:10px; }
+  .script li { margin:4px 0; }
+  .elenco { list-style:none; padding:0; margin:0; }
+  .elenco li { padding:10px 0; border-top:1px solid var(--blu3); display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .elenco a { color:var(--giallo); font-weight:700; }
+  .vuoto { color:var(--grigio); }
+  .blocco { max-width:640px; margin:60px auto; text-align:center; padding:0 20px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="marchio">AI Elite Advisory</div>
+  <h1 id="saluto">Registra la chiamata</h1>
+  <p>Scrivi il nome del contatto, avvia la registrazione e chiama. Alla fine il file arriva da solo nella tua cartella, e qualche minuto dopo trovi qui sotto il riscontro sulla chiamata.</p>
+</header>
+
+<div id="nonvalido" class="blocco" hidden>
+  <h2>Link non valido</h2>
+  <p class="nota">Usa il link personale che ti ha mandato il tuo referente. Se non lo trovi, scrivigli nel gruppo.</p>
+</div>
+
+<main id="app" hidden>
+  <section>
+    <div class="card">
+      <h2>Nuova chiamata</h2>
+
+      <div class="passo"><b>1</b> Nome e cognome del contatto</div>
+      <input type="text" id="lead" placeholder="Es. Mario Rossi" autocomplete="off" maxlength="60">
+
+      <div class="passo"><b>2</b> Come chiami</div>
+      <div class="scelte">
+        <label><input type="radio" name="modo" value="vivavoce" checked>
+          <span>Dal telefono, in vivavoce accanto al computer<small>Registra il microfono del computer: sente te e il contatto.</small></span></label>
+        <label><input type="radio" name="modo" value="computer">
+          <span>Dal computer (WhatsApp Web, WhatsApp desktop, Zoom)<small>Ti chiede di condividere la scheda o lo schermo: spunta "condividi audio".</small></span></label>
+      </div>
+
+      <div class="passo"><b>3</b> Registra</div>
+      <button class="grande" id="avvia">Avvia la registrazione</button>
+      <div class="stato" id="statoRec">
+        <div class="timer" id="timer">00:00</div>
+        <div class="livello"><i id="liv"></i></div>
+        <p class="nota" id="notaRec">Sto registrando. Chiama il contatto e segui lo script qui accanto.</p>
+      </div>
+
+      <div class="oppure">oppure, se hai già registrato la chiamata col telefono</div>
+      <div class="file">
+        <input type="file" id="file" accept="audio/*,video/*">
+        <button class="secondario" id="caricaFile">Carica il file</button>
+      </div>
+      <p class="nota">iPhone: durante la chiamata tocca il tasto di registrazione in alto a sinistra, la trovi poi nell'app Note. Android: usa il registratore chiamate del telefono.</p>
+
+      <div class="stato" id="statoUp">
+        <div id="testoUp">Sto caricando la chiamata nella tua cartella…</div>
+        <div class="barra"><i id="barra"></i></div>
+        <div id="salva" hidden style="margin-top:10px"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Le tue chiamate</h2>
+      <ul class="elenco" id="elenco"><li class="vuoto">Ancora nessuna chiamata caricata.</li></ul>
+      <p class="nota">Il riscontro arriva di solito entro 15 minuti dal caricamento.</p>
+    </div>
+  </section>
+
+  <section class="card script" id="script">
+    <h2>Script prima chiamata</h2>
+    <div id="testoScript" class="nota">Carico lo script…</div>
+  </section>
+</main>
+
+<script>
+/* Indirizzo del ricevitore Apps Script (app web). Vuoto finche' non e' pubblicato. */
+var RICEVITORE = '';
+var codice = new URLSearchParams(location.search).get('c') || '';
+var rec = null, pezzi = [], inizio = 0, giro = null, flussi = [], ctx = null, analizzatore = null, mimeScelto = '';
+
+function $(id) { return document.getElementById(id); }
+function due(n) { return String(n).padStart(2, '0'); }
+function durata(s) { return due(Math.floor(s / 60)) + ':' + due(Math.floor(s % 60)); }
+function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+function chiama(azione) {
+  return fetch(RICEVITORE + '?azione=' + azione + '&c=' + encodeURIComponent(codice)).then(function (r) { return r.json(); });
+}
+
+function mostraScript(testo) {
+  if (!testo) { $('testoScript').textContent = 'Lo script lo trovi nella tua cartella, in SCRIPT Vendita.'; return; }
+  var righe = testo.split(/\r?\n/).map(function (r) { return r.trim(); }).filter(Boolean);
+  var html = '', lista = false;
+  righe.forEach(function (r, i) {
+    var punto = /^[*•]\s*/.test(r);
+    if (punto && !lista) { html += '<ul>'; lista = true; }
+    if (!punto && lista) { html += '</ul>'; lista = false; }
+    var t = esc(r.replace(/^[*•]\s*/, ''));
+    if (punto) html += '<li>' + t + '</li>';
+    else if (i === 0) return;
+    else if (/^\d+\.\s/.test(r) || (r.length < 48 && !/[.?!:"]$/.test(r))) html += '<h3>' + t + '</h3>';
+    else if (/^["“]/.test(r)) html += '<p class="citazione">' + t + '</p>';
+    else if (/^_+$/.test(r)) html += '<hr>';
+    else html += '<p>' + t + '</p>';
+  });
+  if (lista) html += '</ul>';
+  $('testoScript').className = '';
+  $('testoScript').innerHTML = html;
+}
+
+function aggiornaElenco() {
+  chiama('chiamate').then(function (d) {
+    if (!d.ok || !d.chiamate.length) return;
+    $('elenco').innerHTML = d.chiamate.map(function (c) {
+      var g = new Date(c.quando).toLocaleString('it-IT', {day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'});
+      var destra = c.feedback ? '<a href="' + c.feedback + '" target="_blank" rel="noopener">Leggi il riscontro</a>'
+                              : '<span class="nota">' + esc(c.stato) + '</span>';
+      return '<li><span><strong>' + esc(c.lead) + '</strong> <span class="nota">' + g + (c.durata ? ' · ' + durata(c.durata) : '') + '</span></span>' + destra + '</li>';
+    }).join('');
+  }).catch(function () {});
+}
+
+function sceltaMime() {
+  var tipi = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'];
+  for (var i = 0; i < tipi.length; i++) if (window.MediaRecorder && MediaRecorder.isTypeSupported(tipi[i])) return tipi[i];
+  return '';
+}
+
+function nomeLead() {
+  var n = $('lead').value.trim();
+  if (n.length < 2) { alert('Scrivi prima nome e cognome del contatto.'); $('lead').focus(); return ''; }
+  return n;
+}
+
+async function avvia() {
+  if (!nomeLead()) return;
+  var modo = document.querySelector('input[name=modo]:checked').value;
+  try {
+    var mic = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: modo === 'computer', noiseSuppression: false, autoGainControl: true}});
+    flussi = [mic];
+    ctx = new (window.AudioContext || window.webkitAudioContext)();
+    var uscita = ctx.createMediaStreamDestination();
+    analizzatore = ctx.createAnalyser(); analizzatore.fftSize = 512;
+    var m = ctx.createMediaStreamSource(mic); m.connect(uscita); m.connect(analizzatore);
+    if (modo === 'computer') {
+      var schermo = await navigator.mediaDevices.getDisplayMedia({video: true, audio: true});
+      flussi.push(schermo);
+      if (!schermo.getAudioTracks().length) {
+        alert('Non e\' arrivato l\'audio della condivisione. Riprova e spunta "condividi audio", oppure scegli il vivavoce.');
+        ferma(true); return;
+      }
+      var s = ctx.createMediaStreamSource(new MediaStream(schermo.getAudioTracks()));
+      s.connect(uscita); s.connect(analizzatore);
+      schermo.getVideoTracks().forEach(function (t) { t.onended = function () { if (rec && rec.state === 'recording') ferma(); }; });
+    }
+    mimeScelto = sceltaMime();
+    rec = new MediaRecorder(uscita.stream, mimeScelto ? {mimeType: mimeScelto, audioBitsPerSecond: 48000} : undefined);
+    pezzi = [];
+    rec.ondataavailable = function (e) { if (e.data && e.data.size) pezzi.push(e.data); };
+    rec.onstop = finito;
+    rec.start(5000);
+    inizio = Date.now();
+    $('statoRec').classList.add('on');
+    $('avvia').textContent = 'Termina e carica';
+    $('avvia').classList.add('ferma');
+    $('lead').disabled = true;
+    var buf = new Uint8Array(analizzatore.frequencyBinCount);
+    giro = setInterval(function () {
+      var s = (Date.now() - inizio) / 1000;
+      $('timer').textContent = durata(s);
+      analizzatore.getByteTimeDomainData(buf);
+      var picco = 0; for (var i = 0; i < buf.length; i++) picco = Math.max(picco, Math.abs(buf[i] - 128));
+      $('liv').style.width = Math.min(100, picco * 1.6) + '%';
+      if (s > 45 * 60) ferma();
+    }, 200);
+  } catch (e) {
+    ferma(true);
+    alert('Il browser non mi ha dato il microfono. Controlla di aver premuto "Consenti". Se il computer aziendale lo blocca, registra la chiamata col telefono e caricala qui sotto.');
+  }
+}
+
+function ferma(annulla) {
+  clearInterval(giro);
+  if (rec && rec.state === 'recording') { rec._annulla = !!annulla; rec.stop(); }
+  flussi.forEach(function (f) { f.getTracks().forEach(function (t) { t.stop(); }); });
+  flussi = [];
+  if (ctx) { ctx.close(); ctx = null; }
+  $('avvia').textContent = 'Avvia la registrazione';
+  $('avvia').classList.remove('ferma');
+  $('lead').disabled = false;
+  if (annulla) $('statoRec').classList.remove('on');
+}
+
+function finito() {
+  if (rec._annulla) return;
+  var secondi = Math.round((Date.now() - inizio) / 1000);
+  var blob = new Blob(pezzi, {type: (mimeScelto || 'audio/webm').split(';')[0]});
+  $('notaRec').textContent = 'Registrazione chiusa: ' + durata(secondi) + '.';
+  carica(blob, $('lead').value.trim(), secondi, 'pagina');
+}
+
+function carica(blob, lead, secondi, fonte) {
+  $('statoUp').classList.add('on');
+  $('salva').hidden = true;
+  $('testoUp').textContent = 'Sto caricando la chiamata nella tua cartella…';
+  $('barra').style.width = '3%';
+  $('avvia').disabled = true; $('caricaFile').disabled = true;
+  var mime = blob.type || 'audio/webm';
+  fetch(RICEVITORE, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'},
+    body: JSON.stringify({c: codice, lead: lead, mime: mime, size: blob.size, durata: secondi, fonte: fonte})})
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (!d.ok) throw new Error(d.motivo || 'ricevitore');
+      return new Promise(function (ok, ko) {
+        var x = new XMLHttpRequest();
+        x.open('PUT', d.url);
+        x.setRequestHeader('Content-Type', mime);
+        x.upload.onprogress = function (e) { if (e.lengthComputable) $('barra').style.width = Math.max(3, e.loaded / e.total * 100) + '%'; };
+        x.onload = function () { (x.status === 200 || x.status === 201) ? ok() : ko(new Error('drive ' + x.status)); };
+        x.onerror = function () { ko(new Error('rete')); };
+        x.send(blob);
+      });
+    })
+    .then(function () {
+      $('barra').style.width = '100%';
+      $('testoUp').textContent = 'Fatto: la chiamata con ' + lead + ' e\' nella tua cartella. Il riscontro arriva qui sotto entro una quindicina di minuti.';
+      $('lead').value = ''; $('file').value = '';
+      setTimeout(aggiornaElenco, 1500);
+    })
+    .catch(function () {
+      $('testoUp').textContent = 'Il caricamento non e\' andato a buon fine. Salva il file qui sotto, cosi\' non lo perdi, e riprova dal tasto "Carica il file".';
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'Chiamata ' + lead + '.' + (mime.indexOf('mp4') >= 0 ? 'm4a' : 'webm');
+      a.textContent = 'Salva la registrazione sul computer';
+      a.style.color = '#FFD21F'; a.style.fontWeight = '700';
+      $('salva').innerHTML = ''; $('salva').appendChild(a); $('salva').hidden = false;
+    })
+    .finally(function () { $('avvia').disabled = false; $('caricaFile').disabled = false; });
+}
+
+$('avvia').onclick = function () { (rec && rec.state === 'recording') ? ferma() : avvia(); };
+$('caricaFile').onclick = function () {
+  var f = $('file').files[0];
+  var lead = nomeLead();
+  if (!lead) return;
+  if (!f) { alert('Scegli prima il file della registrazione.'); return; }
+  carica(f, lead, 0, 'file');
+};
+window.addEventListener('beforeunload', function (e) { if (rec && rec.state === 'recording') { e.preventDefault(); e.returnValue = ''; } });
+
+if (!codice || !RICEVITORE) {
+  $('nonvalido').hidden = false;
+  if (!RICEVITORE) $('nonvalido').querySelector('h2').textContent = 'Pagina in preparazione';
+} else {
+  chiama('cliente').then(function (d) {
+    if (!d.ok) { $('nonvalido').hidden = false; return; }
+    $('app').hidden = false;
+    $('saluto').textContent = 'Ciao ' + d.nome + ', registra la chiamata';
+    mostraScript(d.script);
+    aggiornaElenco();
+    setInterval(aggiornaElenco, 60000);
+  }).catch(function () { $('nonvalido').hidden = false; });
+}
+</script>
+</body>
+</html>
