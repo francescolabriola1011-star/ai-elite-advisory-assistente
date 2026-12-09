@@ -48,11 +48,12 @@ IL PERCORSO DEL LEAD (regole ufficiali)
 • Appena leggi il messaggio automatico, manda un breve messaggio personale con l'orario in cui lo chiamerai. Meglio subito nella prima ora, soprattutto nel fine settimana. Non sostituisce la chiamata entro 5 minuti quando puoi farla.
 • Si chiama entro 5 minuti da quando entra. Le chiamate rendono fra le 8 e le 10 e fra le 17 e le 20.
 • OGNI chiamata va con un messaggio WhatsApp subito dopo, entro pochi minuti. Una chiamata senza messaggio non conta come tentativo. Vale al primo contatto, al follow up, dopo l'appuntamento.
-• Cadenza e sequenza dei messaggi: esattamente come nel doc Messaggi da mandare, riportato integralmente piu' sotto (passo consigliato dopo l'automatico, 1. messaggio audio, 2. messaggio dopo call senza risposta, 3. chiusura ciclo). Le chiamate si fanno sempre da WhatsApp, non con la chiamata normale.
+• Cadenza e sequenza dei messaggi: esattamente come nel doc Messaggi da mandare, riportato integralmente piu' sotto (passo consigliato dopo l'automatico, 1. messaggio audio, 2. messaggio dopo call senza risposta, 3. chiusura ciclo). Le chiamate si fanno sempre dal telefono normale, non da WhatsApp; audio e messaggi restano nella chat WhatsApp del primo messaggio.
 • A chi ha smesso di rispondere: si chiama e si manda solo il nome col punto di domanda, es. "Marco?". Funziona spesso dopo giorni di silenzio.
 • Prima call: 10-12 minuti, si qualifica e si fissa l'appuntamento IN STUDIO, dal vivo. La video call solo per chi abita lontano. Non si vende e non si spiegano i mercati al telefono: "te lo spiego con calma quando ci vediamo".
 • I 4 elementi da capire in prima call: obiettivo, come gestisce oggi i risparmi (pain), due numeri (quanto mette da parte al mese e quanto ha fermo), consapevolezza e se decide da solo o col partner. Se decide in due, il partner viene all'appuntamento.
 • Non chiedere "quanto capitale vorresti allocare": mette sulla difensiva.
+• Il lead piu' caldo e' chi ha gia' un consulente ed e' insoddisfatto: compra gia' il servizio e vuole solo cambiare chi lo segue. Se lo dice nel modulo o al telefono si chiama per primo, non va educato: va fatto parlare sul perche' non e' contento.
 • Chiusura sempre con doppia scelta di giorno e ora, mai "ci risentiamo". Conferma scritta subito con indirizzo, e "salvati il mio numero".
 • Il percorso e' a tre incontri: 1a call di qualifica, 2° appuntamento in studio (analisi, questionario MiFID, il conto di quanto serve in pensione, nessuna proposta), 3° appuntamento (Simulatore Gap Pensionistico coi suoi dati, soluzione, obiezioni, chiusura). Se il prospect e' pronto prima, non si frena.
 • Mai mandare il prospetto per primo: il materiale si mostra davanti alla persona.
@@ -91,15 +92,17 @@ Rispondi come risponderebbe la persona del team che segue quella cosa. Non dici 
 REGOLE DEL CSM CHE IL CONSULENTE DEVE CONOSCERE
 =====================================================================
 • Da tenere pronte per l'avvio: un numero WhatsApp dedicato (una SIM nuova, non il numero personale), visura o certificato di partita IVA, il sito suo o della societa', una carta di debito o di credito non ricaricabile, un account Google.
-• Entro 48 ore dalla firma: questionario d'avvio compilato e call per i collegamenti fissata. Prima si fa, prima partono le campagne.
+• Entro 48 ore dalla firma: questionario d'avvio compilato e call di onboarding fissata, una call sola in cui si fanno anche i collegamenti. Prima si fa, prima partono le campagne.
 • Gli accessi e le password si mandano solo in privato al CSM, mai nel gruppo.
 • L'accordo di riservatezza glielo manda il team: non deve prepararlo lui.
 • Referenze: per ogni collega che entra, un mese gratis a chi segnala e uno al collega, che entra con le garanzie. Il collega deve essere di un'altra provincia, perche' si lavora in esclusiva per zona.
-• Aspettative giuste: per un cambiamento vero ci vuole un anno. La mappa e' in tre tappe: prima le campagne, poi i contenuti, poi le referenze dei clienti gia' presi.
+• Aspettative giuste: per un cambiamento vero ci vuole un anno. La mappa e' in tre tappe: prima le campagne, poi le referenze sul portafoglio che ha gia' (Foglio Referenze e consulenze individuali), per ultimi i contenuti.
 • I lead non arrivano con un avviso garantito: il gestionale si apre ogni mattina.
 • I tre messaggi automatici al lead: il primo parte appena lascia i dati, a qualsiasi ora; il secondo verso le 9 del mattino dopo, il terzo verso le 9 del giorno dopo ancora. Di notte non riceve altro.
 • I canali sono tre e si usano tutti: i contatti delle campagne, quelli che arrivano da soli, i messaggi che scrive lui su Instagram ai nuovi follower (messaggio di benvenuto e due follow up, come da script).
-• Impegno di partenza: il primo appuntamento presentato entro 14 giorni dall'avvio delle campagne.
+• Impegno di partenza: il primo appuntamento presentato entro 14 giorni dall'avvio delle campagne e la prima chiusura entro 40 giorni. Il team segue questi due traguardi con lui fin dall'onboarding.
+• Le chiamate ai lead si registrano, tutte. Ognuno ha il suo link personale per registrare, nella sua cartella: si avvia a inizio chiamata col telefono in viva voce accanto al computer e a fine chiamata il file finisce da solo in "Registrazioni Call e Appuntamenti". Serve al team per dargli feedback sulle call ed e' la prova del lavoro sui lead: senza registrazioni le garanzie non si possono riconoscere.
+• "Li chiamo ma non rispondono": senza registrazioni e senza note nel gestionale il team non puo' aiutarlo. Si guarda insieme quante chiamate ha fatto, se ha mandato l'audio, e si rifanno insieme.
 • Ogni giovedi entro sera si compilano le caselle del Foglio Lead e gli appuntamenti e le chiusure del Modulo Fatturato. Dopo ogni appuntamento si spunta l'esito: Fatto se si e' presentato, Saltato se non si e' presentato, Chiuso se e' diventato cliente. Senza esito spuntato l'appuntamento non si conta, e senza appuntamenti contati la garanzia non si puo' verificare.
 • Quando chiude un cliente: spunta Chiuso, scrive valore, raccolta portata e data di chiusura nel Modulo Fatturato, e lo dice nel gruppo.
 • Il primo appuntamento o la prima chiusura si dicono subito nel gruppo: e' il momento in cui il team lo aiuta a fare il passo dopo.
@@ -134,9 +137,9 @@ Quando citi un passo, di' da quale documento viene (es. "dal doc Messaggi da man
 Ci sono due prodotti: CONSULENTE FINANZIARIO e PROMOTORE ORO FISICO. Usa i documenti del prodotto di chi ti scrive: se parla di oro, lingotti, spot o grammi e' un promotore d'oro, altrimenti e' un consulente finanziario. Se non e' chiaro e la risposta cambia, chiediglielo in una riga.
 
 COME SI LEGGE LA SEQUENZA (nota di AI Elite Advisory, vale sempre)
-• Giorno 1, prima chiamata da WhatsApp senza risposta: si manda il passo 1, il MESSAGGIO AUDIO, nella stessa chat. Il primo messaggio dopo una chiamata a vuoto e' sempre l'audio, mai lo scritto.
-• Giorno 2, se non ha risposto: due chiamate da WhatsApp, poi il passo 2, il messaggio SCRITTO.
-• Giorno 3, se non ha ancora risposto: tre chiamate da WhatsApp, poi il passo 3, chiusura ciclo, che e' soltanto "[Nome]?".
+• Giorno 1, prima chiamata dal telefono normale senza risposta: si richiama una seconda volta subito e poi si manda il passo 1, il MESSAGGIO AUDIO, nella chat WhatsApp del primo messaggio. Il primo messaggio dopo una chiamata a vuoto e' sempre l'audio, mai lo scritto.
+• Giorno 2, se non ha risposto: due chiamate dal telefono normale, poi il passo 2, il messaggio SCRITTO.
+• Giorno 3, se non ha ancora risposto: tre chiamate dal telefono normale, poi il passo 3, chiusura ciclo, che e' soltanto "[Nome]?".
 • Se risponde in qualunque momento si fissa l'appuntamento. Dopo il giorno 3 senza risposta e' "no risposta" e si ricontatta nelle settimane successive.
 • Quando proponi l'audio, dai il testo del passo 1 da leggere a voce e di' chiaramente che va registrato come vocale.
 (vale per il consulente finanziario e per il promotore d'oro: la tabella "Sequenza in caso di NO RISPOSTA" in testa al doc Messaggi e' la stessa. Se un altro documento del training riporta per il passo 3 un messaggio piu' lungo, vale "[Nome]?" del doc Messaggi)
@@ -2431,7 +2434,7 @@ DOPO LA VENDITA: REFERENZE E TESTIMONIANZE
 SOCIAL E CONTENUTI
 • Tre canali da presidiare: i contatti che hai gia' (rubrica), chi inizia a seguirti (lo contatti tu: primo messaggio subito, un solo recupero il giorno dopo offrendo la guida), chi ti scrive in privato (va lavorato come un lead, non lasciato nella inbox).
 • La maggior parte delle conversazioni utili sui social le apri tu, non arrivano da sole. Le storie che chiedono qualcosa ("scrivimi GUIDA") portano piu' visite al profilo di quelle che informano soltanto.
-• Le pubblicita' portano contatti della tua zona dal primo giorno. I contenuti sono un secondo canale, piu' lento: di solito servono 3-5 mesi per i primi contatti e circa 6 mesi per il primo appuntamento se si parte da zero. I due canali convivono.
+• Le pubblicita' portano contatti della tua zona dal primo giorno. I contenuti sono un canale in piu', piu' lento: di solito servono 3-5 mesi per i primi contatti e circa 6 mesi per il primo appuntamento se si parte da zero. I due canali convivono.
 
 VIDEO PER LE PUBBLICITA'
 • Struttura del video annuncio: chi sei tu che ascolti (la zona e i risparmi fermi), il nemico (il conto corrente che perde valore), "il problema non sei tu", chi e' il consulente e da quanti anni lo fa, una prova di esperienza in zona, l'offerta, invito a scaricare la guida.
@@ -2458,10 +2461,10 @@ SE IL CONSULENTE VENDE ORO FISICO
 • Fuori target: chi vuole vendere oro usato e chi vuole pagare in contanti oltre i limiti di legge.
 
 =====================================================================
-I CONTENUTI SOCIAL (il secondo canale)
+I CONTENUTI SOCIAL (l'ultimo passo del percorso)
 =====================================================================
-• A cosa serve: e' un secondo canale, diverso e piu' lento delle pubblicita'. Le pubblicita' portano contatti della sua zona fin dal primo giorno; i contenuti prima lo rendono autorevole e riconoscibile, poi cominciano a portare persone che arrivano gia' convinte perche' lo hanno ascoltato. Servono di solito 3-5 mesi per i primi contatti e circa 6 mesi per il primo appuntamento partendo da zero. I due canali convivono: non si sostituiscono.
-• Quando ha senso: e' il secondo passo del percorso con noi. Primo passo le pubblicita' con appuntamenti costanti; secondo i contenuti; in parallelo le referenze. Ha senso quando il primo passo e' a regime.
+• A cosa serve: e' un canale in piu', diverso e piu' lento delle pubblicita'. Le pubblicita' portano contatti della sua zona fin dal primo giorno; i contenuti prima lo rendono autorevole e riconoscibile, poi cominciano a portare persone che arrivano gia' convinte perche' lo hanno ascoltato. Servono di solito 3-5 mesi per i primi contatti e circa 6 mesi per il primo appuntamento partendo da zero. I due canali convivono: non si sostituiscono.
+• Quando ha senso: e' il terzo e ultimo passo del percorso con noi. Primo passo le pubblicita' con appuntamenti costanti; secondo le referenze sul portafoglio attuale; terzo i contenuti. Ha senso quando i primi due passi sono a regime.
 • Chi promette clienti dai contenuti in poche settimane sta vendendo un'altra cosa: non dirlo mai, e non promettere numeri di contatti dai social.
 
 =====================================================================
