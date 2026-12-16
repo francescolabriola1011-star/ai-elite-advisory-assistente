@@ -33,7 +33,7 @@
         {
           "d": "Se porto un collega cosa ci guadagno?",
           "chi": "CSM",
-          "r": "Un mese gratis a te e uno a lui, che entra con le stesse garanzie. Il collega deve essere di un'altra provincia: lavoriamo in esclusiva per zona."
+          "r": "Un mese gratis a te e uno a lui, che entra con le stesse garanzie. Il collega deve essere fuori dalla tua zona (la tua citta' piu' 25 km): lavoriamo in esclusiva per zona."
         }
       ]
     },
@@ -207,7 +207,7 @@
         {
           "d": "Cosa dice la mia garanzia?",
           "chi": "CSM",
-          "r": "Vale solo quello che c'e' scritto nel contratto firmato: per il dettaglio chiedi al CSM. I presupposti sono sempre gli stessi: lead lavorati col metodo, automazioni attive, calendario condiviso, training seguiti e gestionale aggiornato."
+          "r": "Vale solo quello che c'e' scritto nel contratto firmato. Nei contratti nuovi: 25 contatti qualificati, 5 appuntamenti presentati e almeno 2 appuntamenti con prospect 100K€+ al mese (appuntamenti, non clienti chiusi). Se hai firmato prima, valgono i numeri del tuo contratto fino al rinnovo. Per il dettaglio chiedi al CSM. I presupposti sono sempre gli stessi: lead lavorati col metodo, automazioni attive, calendario condiviso, training seguiti e gestionale aggiornato."
         },
         {
           "d": "Cosa devo compilare il giovedi?",
