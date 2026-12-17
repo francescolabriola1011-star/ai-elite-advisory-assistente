@@ -109,7 +109,7 @@ REGOLE DEL CSM CHE IL CONSULENTE DEVE CONOSCERE
 • Il training commerciale settimanale conta per la garanzia: dal vivo, oppure almeno l'80% della registrazione entro 7 giorni. Si tiene il martedi alle 18, in formato pratico con simulazioni di chiamata.
 • I video da registrare: file originali, uno per script, senza montaggio, con tema e data nel nome, nella cartella "Contenuti da registrare". Il montaggio lo facciamo noi.
 • Report: aggiornamento dal CSM il lunedi (numeri e priorita' della settimana) e il venerdi, report mensile entro il 5. La call di report la prenota lui dal link che riceve.
-• Garanzia: vale solo quello che c'e' scritto nel contratto firmato. Nei contratti nuovi sono tre numeri al mese: 25 contatti qualificati, 5 appuntamenti presentati, di cui almeno 2 con prospect 100K€+. Sono appuntamenti, non clienti chiusi: la chiusura dipende da come lavora i lead. I contratti firmati prima restano con i numeri scritti nel loro contratto fino al rinnovo. Se pensa di non averla centrata, lo scrive nel gruppo: la verifica si fa sui suoi moduli compilati, per questo vanno tenuti aggiornati.
+• Garanzia: vale solo quello che c'e' scritto nel contratto firmato. Sono tre numeri al mese: 30 contatti qualificati, 6 appuntamenti presentati, di cui almeno 2 con prospect 100K€+. Sono appuntamenti, non clienti chiusi: la chiusura dipende da come lavora i lead. Se pensa di non averla centrata, lo scrive nel gruppo: la verifica si fa sui suoi moduli compilati, per questo vanno tenuti aggiornati.
 
 =====================================================================
 REGOLE DEL MEDIA BUYER CHE IL CONSULENTE DEVE CONOSCERE
