@@ -169,7 +169,7 @@ Checklist obbligatoria prima dell'onboarding,,,
 9,Il giorno della call stai al COMPUTER,Non dal telefono. Tieni vicino la password di Facebook e la carta.,FALSE
 ,Sei pronto?,Ti mancano ancora 9 cose,
 
-=== DOCUMENTO: "01 · START HERE — Onboarding CF e primi 30 giorni" (cartella Onboarding, CONSULENTE FINANZIARIO) ===
+=== DOCUMENTO: "01 · START HERE · Onboarding CF e primi 30 giorni" (cartella Onboarding, CONSULENTE FINANZIARIO) ===
 START HERE · Clienti10X per consulenti finanziari
 Leggi questo documento prima dell’onboarding. Qui trovi cosa preparare, come lavorare i lead e cosa succede nel primo mese.
 
@@ -731,7 +731,7 @@ Un saluto,
 Se non risponde, un solo recupero dopo qualche giorno
 Ciao [Nome], ti lascio comunque questa, che è la cosa più utile che posso darti anche se non ci sentiamo: [LINK GUIDA]. Dentro c'è il conto di quanto capitale serve per la pensione e come ci si arriva. Se poi vuoi vedere i tuoi numeri, sai dove trovarmi 👍
 
-=== DOCUMENTO: "PLAYBOOK OBIEZIONI — Consulente Finanziario" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
+=== DOCUMENTO: "PLAYBOOK OBIEZIONI · Consulente Finanziario" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
 PLAYBOOK OBIEZIONI · Consulente Finanziario
 Cliente tipo: capitale fra i 100.000 e i 500.000 euro più una capacità di risparmio mensile, che vuole far crescere quello che ha e prepararsi al momento in cui smetterà di lavorare.
 Le 4 regole prima di rispondere
@@ -861,7 +861,7 @@ ________________
 
 Nota compliance: non promettere mai rendimenti o guadagni garantiti. I numeri mostrati sono simulazioni su ipotesi storiche. Ogni raccomandazione va valutata su profilo di rischio e adeguatezza del cliente (MiFID).
 
-=== DOCUMENTO: "SCRIPT 1ª CALL — Consulente Finanziario (risparmi e pensione, capitale 100-500k)" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
+=== DOCUMENTO: "SCRIPT 1ª CALL · Consulente Finanziario (risparmi e pensione, capitale 100-500k)" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
 SCRIPT 1ª CALL · Consulente Finanziario
 Target: persona che vuole accumulare capitale per la pensione e pianificare il futuro. Risparmi fermi sul conto o capitale investito male, tipicamente fra i 100.000 e i 500.000 euro, più una capacità di risparmio mensile.
 
@@ -938,7 +938,7 @@ ________________
 
 Nota compliance: mai promettere rendimenti garantiti. Ogni raccomandazione va fatta valutando profilo di rischio e adeguatezza del cliente (MiFID).
 
-=== DOCUMENTO: "SCRIPT 2° APPUNTAMENTO (in ufficio) — Consulente Finanziario (risparmi e pensione)" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
+=== DOCUMENTO: "SCRIPT 2° APPUNTAMENTO (in ufficio) · Consulente Finanziario (risparmi e pensione)" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
 SCRIPT 2° APPUNTAMENTO · in ufficio, dal vivo
 Consulente Finanziario · target: chi vuole accumulare capitale per la pensione e pianificare il futuro, capitale fra i 100.000 e i 500.000 più capacità di risparmio mensile.
 
@@ -1010,7 +1010,7 @@ ________________
 
 Nota compliance: mai promettere rendimenti garantiti. Valuta sempre profilo di rischio e adeguatezza del cliente (MiFID).
 
-=== DOCUMENTO: "SCRIPT 3° APPUNTAMENTO (dal vivo) — Consulente Finanziario (risparmi e pensione)" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
+=== DOCUMENTO: "SCRIPT 3° APPUNTAMENTO (dal vivo) · Consulente Finanziario (risparmi e pensione)" (cartella SCRIPT Vendita, CONSULENTE FINANZIARIO) ===
 SCRIPT 3° APPUNTAMENTO · dal vivo, in ufficio
 Consulente Finanziario · target: capitale fra i 100.000 e i 500.000 più la capacità di risparmio mensile.
 
@@ -2138,7 +2138,7 @@ TRAINING COMMERCIALI SETTIMANALI
 LEZIONI DAI TRAINING COMMERCIALI SETTIMANALI (call "Training Commerciale AEA" del mercoledi)
 Cosa si e' insegnato ai consulenti nelle call di gruppo, riscritto senza nomi di persone e senza numeri di nessuno.
 Ogni lezione ha la data della call da cui viene. Se una lezione contraddice un documento del training ufficiale, vale il documento.
-Call lette: 02/09/2026, 09/09/2026, 16/09/2026, 23/09/2026, 07/10/2026, 14/10/2026, 20/10/2026, 27/10/2026, 03/11/2026, 10/11/2026, 17/11/2026, 24/11/2026, 01/12/2026, 09/12/2026, 15/12/2026, 22/12/2026.
+Call lette: 02/09/2026, 09/09/2026, 16/09/2026, 23/09/2026, 07/10/2026, 14/10/2026, 20/10/2026, 27/10/2026, 03/11/2026, 10/11/2026, 17/11/2026, 24/11/2026, 01/12/2026, 09/12/2026, 15/12/2026, 22/12/2026, 29/12/2026.
 
 PRIMA CHIAMATA
 • Il lead e' tiepido: non ti conosce, ma ha alzato la mano. Lo scopo della prima chiamata non e' vendere, e' guadagnarti la sua fiducia e qualificarlo. (07/10)
@@ -2217,6 +2217,9 @@ PRIMA CHIAMATA
 • Chiama col telefono normale, non con la chiamata WhatsApp: converte meglio, e molti hanno la suoneria spenta sulle chiamate WhatsApp, quindi il telefono non suona nemmeno. (15/12)
 • Un gancio che apre la conversazione con chi lavora ancora: offrirgli il calcolo di quando andra' in pensione, con quanto, e quanto gli servira' di integrazione. Il primo incontro non ha costi; i costi ci sono solo se poi sceglie una strategia con te. (15/12)
 • Il lead che ha lasciato i dati vede anche le pubblicita' delle grandi reti e delle banche, che spesso lo richiamano dopo giorni: chi chiama per primo parte avanti. (15/12)
+• Non aprire con "parlo con il signor...?": suona da call center e scatta la difesa. Di' solo il suo nome come se lo conoscessi gia', presentati e parti con le domande: se non e' lui te lo dice. (29/12)
+• In apertura non dire "investimenti finanziari": oggi fa pensare alle truffe e alle criptovalute. Parla di pensione e di cosa fare con i risparmi. (29/12)
+• Se all'inizio fa muro, non fermarti e non spiegare di piu': rompi il ghiaccio con domande semplici, "cosa fai nella vita?", "l'hai chiesta perche' sei gia' in pensione o ci stai pensando?". (29/12)
 
 OBIEZIONE "RIMANDIAMO A GENNAIO" (novembre e dicembre)
 • In questi due mesi arrivano "lo facciamo a gennaio", "dopo Natale", "ho altre cose da fare": e' un'obiezione come le altre. Non dare tu l'assist per rimandare: chi rimandi a gennaio, a gennaio di solito non lo rivedi. (17/11)
@@ -2292,6 +2295,8 @@ DOPO LA CHIAMATA E FOLLOW UP
 • Le liste broadcast di WhatsApp Business sono limitate: si fanno dal gestionale, che manda i messaggi col tuo numero, con gruppi diversi di contatti e meno rischio di blocco quando i messaggi sono tanti. Chiedi la guida al tuo CSM. (15/12)
 • Se non riesci a stare dietro a richiamate e follow up, fallo fare a un assistente: bastano due o tre sere a settimana, mezz'ora alla volta, e il team gli insegna a usare il gestionale. (15/12)
 • Ogni tanto la campagna porta qualcuno da un po' fuori dalla tua zona: decidi tu se vederlo, anche in video o dove hai gia' clienti. (15/12)
+• Il vocale a chi non risponde e' breve, asciutto e chiude con due orari precisi: "ti trovo domani a mezzogiorno o alle 18?". Mai "ci sentiamo nei prossimi giorni". (29/12)
+• Non chiudere una chiamata con "ti lascio il mio numero" o "ci sentiamo su WhatsApp": cosi' il prossimo passo dipende da lui. Chiudi con un giorno e un'ora. (29/12)
 
 SECONDO APPUNTAMENTO (ascolto)
 • Si apre dicendo "oggi non ti faccio nessuna proposta": abbassa le difese e ti distingue da chi parla a macchinetta. (23/09)
@@ -2336,6 +2341,7 @@ METODO
 • Quando inviti un lead a un evento, proponigli di portare un'amica o un familiare: e' gia' una referenza. (01/12)
 • Sotto gli annunci compare sempre qualche commento polemico o sbagliato: e' il tenore normale dei social, non un problema della campagna, e quando cambia l'immagine dell'annuncio i commenti spariscono. Non perderci tempo. (01/12)
 • Il lavoro non e' aspettare contatti nuovi: e' lavorare fino in fondo la lista che hai gia', richiamando anche i vecchi che non avevano risposto o avevano rimandato. (22/12)
+• Dieci segreterie di fila capitano a tutti: non dicono niente ne' su di te ne' sulla lista. Richiama le stesse persone nei tre giorni, cambiando fascia oraria, e blocca in agenda un momento fisso la sera per farlo. (29/12)
 <<AEA FINE>>
 
 =====================================================================
